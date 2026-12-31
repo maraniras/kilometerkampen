@@ -12,6 +12,10 @@ Competition km = **the sum of each runner's individual runs since 25 Sep** (`run
 
 `base`/`baseRuns` are the rounded 2026 totals on 25 Sep from the Strava app. They're only a fallback and a sanity check. Never change them unless the user asks.
 
+### Finished (since 31 Dec 2026)
+
+`"finished": true` in `data.json` makes the page show the final result: winner, loser who owes cake, no projections or days left. The page also does this by itself once the end date has passed. Remove the line only if the competition is reopened before then.
+
 ### Team mode (off since 22 Nov)
 
 Currently off: everyone runs for themselves. The page still supports teams: if the user asks for team mode again, add e.g. `"teams": [["anna", "mathias"], ["ida"]]` after `runners` in `data.json` (nothing else changes). Then a team's score is the sum of its members' km since 25 Sep and everyone on the losing team bakes; in the running tab each team is one competitor (one card, one chart line), while the run list and history stay per person. Remove `teams` again when the user wants it individual.
